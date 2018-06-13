@@ -12,5 +12,9 @@ The app is about getting news jobs in Bishkek (Kyrgyzstan) published from the hu
 * ButterKnife
 
 ### The final result should be looked like: 
-![](https://imgur.com/a/YaNPX8P.png)
-![](https://imgur.com/a/YaNPX8P.png)
+<img src="https://imgur.com/UpvyHgP.png" width="150" height="300">
+<img src="https://imgur.com/HBrHj8s.png" width="150" height="300">
+<img src="https://imgur.com/0YGk5jg.png" width="150" height="300">
+<img src="https://imgur.com/X6cfzMV.png" width="150" height="300">
+<img src="https://imgur.com/4gOncut.png" width="150" height="300">
+<img src="https://imgur.com/sVl8KEY.png" width="150" height="300">
